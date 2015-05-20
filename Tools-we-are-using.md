@@ -4,3 +4,5 @@
 * http://nodemon.io/
 * https://chrome.google.com/webstore/detail/css-gradient-inspector/
 * https://chrome.google.com/webstore/detail/angularjs-batarang/
+* https://dutzi.github.io/tamper/
+* https://chrome.google.com/webstore/detail/css-gradient-inspector/
