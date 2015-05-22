@@ -99,6 +99,10 @@ On an element, one could either put simply the attribute such as (ng-app, data-n
 ##multi-plicate angular applications be bootstrapped using same element
 Just don't. An error is thrown such as “App Already Bootstrapped with this Element”
 
+##Jquery and Angular
+
+An important point to note is that whatever we do with jQuery can be done with Angular directives with much less code. So, before using jQuery try to figure out if the same thing can be done in a better way without any DOM manipulation. Try to minimize the use of jQuery with Angular.
+
 #General bug with Nodejs
 
 ##windows suck when you want to install  
