@@ -1,6 +1,6 @@
 Welcome to the seeflight wiki!
 
-You will find our document about:
+You will find our documents about:
 
 1.[Advices for the development of our application](https://github.com/rodolfobenitez/seeflight/wiki/Advises-for-angular,-nodejs,-javascript)
 
