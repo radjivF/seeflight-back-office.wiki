@@ -9,3 +9,5 @@ You will find our document about:
 3.[Package description](https://github.com/rodolfobenitez/seeflight/wiki/Packages-Description)
 
 4.[Tools we are using](https://github.com/rodolfobenitez/seeflight/wiki/Tools-we-are-using)
+
+5.[Data dictionary] (https://github.com/seeflight/seeflight/wiki/Data-dictionary)
