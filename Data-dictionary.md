@@ -23,13 +23,13 @@
 		"airport":["Object: type(airport)"]
 	}
 ```
-##Country Object
+##country Object
 ```
 	"country":[
 		"city":"Object: type(city)"
 	]
 ```
-##Research Object 
+##research Object 
 ```
 	"research":{
 		"startCountry":"Object: type(country)",
@@ -40,7 +40,7 @@
 		"arrivalCity":["Object: type(city)"]
 	}
 ```
-##Fly Object
+##fly Object
 ```
 	"fly":{
 		"airplane": "Object: type(airplane)",
@@ -51,7 +51,7 @@
 		"arrivalDate":["Object: type(date)"]
 	}
 ```
-##Airplane Object
+##airplane Object
 ```
 	"airplane":{
 		"name":"Object: type(string)",
