@@ -27,8 +27,8 @@ This application is developed with:
 * Mean.js 
 * Deployed on Heroku
 
-#Poetic-fly
-It a cloud application plateform. This backend application is used for read all API.
+#Flyers
+It our cloud middleware plateform. This backend application is used for read all API.
 
 This application is developed with:
 * Nodejs
