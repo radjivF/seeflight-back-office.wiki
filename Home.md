@@ -13,3 +13,5 @@ You will find our documents about:
 5.[Technical specifications](https://github.com/seeflight/seeflight-back-office/wiki/Technical-specifications)
 
 6.[Data dictionary] (https://github.com/seeflight/seeflight-back-office/wiki/Data-dictionary)
+
+7.[Github workflow] (https://github.com/seeflight/seeflight-back-office/wiki/Github-workflow)
