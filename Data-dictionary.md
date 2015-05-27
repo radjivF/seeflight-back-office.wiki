@@ -25,9 +25,9 @@
 ```
 ##Country Object
 ```
-	"country":{
+	"country":[
 		"city":"Object: type(city)"
-	}
+	]
 ```
 ##Research Object 
 ```
