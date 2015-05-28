@@ -113,6 +113,26 @@ An important point to note is that whatever we do with jQuery can be done with A
 ```
 sudo chown -R `whoami` /usr/local/lib/node_modules
 ```
+#yeoman
+
+If you have this problem:
+````                          ^
+Error: EACCES: permission denied, mkdir '/Users/radjiv/.config/configstore'
+    at Error (native)
+    at Object.fs.mkdirSync (fs.js:789:18)
+    at Function.sync (/usr/local/lib/node_modules/yo/node_modules/configstore/node_modules/mkdirp/index.js:71:13)
+    at Object.create.all.get (/usr/local/lib/node_modules/yo/node_modules/configstore/index.js:41:13)
+    at Object.Configstore (/usr/local/lib/node_modules/yo/node_modules/configstore/index.js:27:44)
+    at new Insight (/usr/local/lib/node_modules/yo/node_modules/insight/lib/index.js:36:34)
+    at Object.<anonymous> (/usr/local/lib/node_modules/yo/lib/cli.js:117:15)
+    at Module._compile (module.js:444:26)
+    at Object.Module._extensions..js (module.js:462:10)
+    at Module.load (module.js:339:32)
+```
+the solution is:
+```
+chown -R $USER:staff ~
+```
 ##Other problems
 
 npm is always the answer 
