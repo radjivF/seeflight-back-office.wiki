@@ -100,44 +100,124 @@ AirportSchema = new Schema({
 ```
 ##city Object
 ```
-	"city":{
-		"country":"Object: type(country)",
-		"airport":["Object: type(airport)"]
-	}
+ CitySchema = new Schema({
+	name: {
+		type: String,
+		default: '',
+		required: 'Please fill City name',
+		trim: true
+	},
+	created: {
+		type: Date,
+		default: Date.now
+	},
+	country:{
+		type:[{ type: Schema.Types.ObjectId, ref: 'Country'}]
+	},
+	airport:{
+		type:[{ type: Schema.Types.ObjectId, ref: 'Airport'}]
+	},
+});
 ```
 ##country Object
 ```
-	"country":[
-		"city":"Object: type(city)"
-	]
+CountrySchema = new Schema({
+	name: {
+		type: String,
+		default: '',
+		required: 'Please fill Country name',
+		trim: true
+	},
+	created: {
+		type: Date,
+		default: Date.now
+	},
+	city:{
+		type:[{ type: Schema.Types.ObjectId, ref: 'City'}]
+	},
+});
 ```
 ##research Object 
 ```
-	"research":{
-		"startCountry":"Object: type(country)",
-		"startAirport":["Object: type(airport)"],
-		"startCity":["Object: type(city)"],
-		"arrivalCountry":"Object: type(country)",
-		"arrivalAirport":["Object: type(airport)"],
-		"arrivalCity":["Object: type(city)"]
+ResearchSchema = new Schema({
+	name: {
+		type: String,
+		default: '',
+		required: 'Please fill Research name',
+		trim: true
+	},
+	created: {
+		type: Date,
+		default: Date.now
+	},
+	user: {
+		type: Schema.ObjectId,
+		ref: 'User'
+	},
+	startAirport: {
+		type: Schema.ObjectId,
+		ref: 'Airport'
+	},
+	arrivalAirport: {
+		type: Schema.ObjectId,
+		ref: 'Airport'
 	}
+});
 ```
 ##fly Object
 ```
-	"fly":{
-		"airplane": "Object: type(airplane)",
-		"startAirport":["Object: type(airport)"],
-		"arrivalAirport":["Object: type(airport)"],
-		"arrivalCity":["Object: type(city)"],
-		"startDate":["Object: type(date)"],
-		"arrivalDate":["Object: type(date)"]
+FlySchema = new Schema({
+	name: {
+		type: String,
+		default: '',
+		required: 'Please fill Fly name',
+		trim: true
+	},
+	created: {
+		type: Date,
+		default: Date.now
+	},
+	airplane:{
+		type:{ type: Schema.Types.ObjectId, ref: 'Airplane'}
+	},
+	startAirport:{
+		type:{ type: Schema.Types.ObjectId, ref: 'Airport'},
+	},
+	startCity:{
+		type:{ type: Schema.Types.ObjectId, ref: 'City'}
+	},
+	arrivalAirport:{
+		type:[{ type: Schema.Types.ObjectId, ref: 'Airport'}]
+	},
+	arrivalCity:{
+		type:{ type: Schema.Types.ObjectId, ref: 'City'}
+	},
+	startDate:{
+		type: Date
+	},
+	arrivalDate:{
+		type: Date
 	}
+});
 ```
 ##airplane Object
 ```
-	"airplane":{
-		"name":"Object: type(string)",
-		"company":"Object: type(string)"
-		
+AirplaneSchema = new Schema({
+	name: {
+		type: String,
+		default: '',
+		required: 'Please fill Airplane name',
+		trim: true
+	},
+	created: {
+		type: Date,
+		default: Date.now
+	},
+	company: {
+		type: String,
+		default: '',
+		required: 'Please fill Airplane name',
+		trim: true
 	}
+});
 ```
