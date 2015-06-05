@@ -12,5 +12,5 @@ to install
 ````
  npm install -g 
 ```
-node-inspector
-npm-check-updates
+* node-inspector
+* npm-check-updates
